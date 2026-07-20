@@ -15,9 +15,11 @@ A responsive calculator built using HTML,CSS,and JavaScript with support for bas
 - JavaScript 
 
 ## Project Structure 
-- index.html
-- style.css
-- script.js
+```
+index.html
+style.css
+script.js
+```
 
 ## Author 
 Amina Mukhtar 
